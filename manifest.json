@@ -1,0 +1,34 @@
+{
+  "slug": "shopify-tax-margin-optimizer",
+  "name": "Shopify Tax & Margin Optimizer",
+  "platform": "apify",
+  "niche": "Apify Store • E‑commerce Finance",
+  "pitch_summary": "Automatically reconcile tax liabilities and plug margin leakage to recover up to 3% of monthly GMV, delivering $30k‑$120k annual savings with less than 5 minutes of setup.",
+  "price_display": "$129/mo",
+  "actions": [
+    "extract_transaction_data",
+    "reconcile_tax_liabilities",
+    "optimize_margin_rules"
+  ],
+  "sample_payload": {
+    "store_url": "myshop.myshopify.com",
+    "api_key": "shpat_1234567890abcdef",
+    "date_range": {
+      "from": "2024-01-01",
+      "to": "2024-01-31"
+    },
+    "tax_jurisdictions": [
+      "BR",
+      "US-CA",
+      "EU"
+    ],
+    "margin_threshold": 0.15,
+    "include_refunds": true
+  },
+  "scopes": [
+    "actor:run",
+    "dataset:write",
+    "key-value-store:read"
+  ],
+  "payment_url": "https://buy.stripe.com/dRmcN7gMF3lUe8AgUH9N12c"
+}
